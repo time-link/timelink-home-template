@@ -1,0 +1,1 @@
+# this directory contains the system files for the project like special web pages, icons, etc..
